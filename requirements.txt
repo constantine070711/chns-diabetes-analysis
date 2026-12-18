@@ -1,0 +1,5 @@
+# Versions used to validate the published analysis on Python 3.11.
+pandas==2.3.3
+numpy==2.2.6
+matplotlib==3.10.8
+openpyxl==3.1.5

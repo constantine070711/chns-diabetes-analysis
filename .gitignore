@@ -1,0 +1,24 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+figures/*.alignment.json
+figures/*.alignment.svg
+
+# Course submissions and local presentation/report generation do not belong here.
+*.docx
+*.pptx
+*.tiff
+tmp/
+output/
+ppt-output/
